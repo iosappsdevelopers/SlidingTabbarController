@@ -82,21 +82,39 @@ public class SlidingTabbarController: UIViewController, SlidingTabbarDelegate {
   
   private func replaceViewController(currentController: UIViewController?, newController: UIViewController?) {
     guard let newController = newController else { return }
-    currentController?.willMove(toParentViewController: nil)
-    container.removeConstraints(container.constraints)
+
+    // Remove the current child view controller
+      currentController?.willMove(toParentViewController: nil)
     currentController?.view.removeFromSuperview()
-    currentController?.removeFromParentViewController()
-    addChildViewController(newController)
+      currentController?.removeFromParentViewController()
+
+    // Add the new child view controller
+      addChildViewController(newController)
+
     newController.view.translatesAutoresizingMaskIntoConstraints = false
     container.addSubview(newController.view)
-    
-    let views: [String: Any] = [ "view": newController.view ]
-    container.addConstraints(NSLayoutConstraint
-      .constraints(withVisualFormat: "H:|[view]|", options: [], metrics: nil, views: views))
-    container.addConstraints(NSLayoutConstraint
-      .constraints(withVisualFormat: "V:|[view]|", options: [], metrics: nil, views: views))
-    newController.didMove(toParentViewController: self)
-    
+
+    let views: [String: Any] = ["view": newController.view]
+
+    container.addConstraints(
+        NSLayoutConstraint.constraints(
+            withVisualFormat: "H:|[view]|",
+            options: [],
+            metrics: nil,
+            views: views
+        )
+    )
+
+    container.addConstraints(
+        NSLayoutConstraint.constraints(
+            withVisualFormat: "V:|[view]|",
+            options: [],
+            metrics: nil,
+            views: views
+        )
+    )
+
+      newController.didMove(toParentViewController: self)
   }
   
   public func viewControllerAtIndex(index: Int) -> UIViewController? {

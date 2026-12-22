@@ -1,12 +1,14 @@
+
 source 'https://github.com/CocoaPods/Specs.git'
+
+platform :ios, '15.0'
+
 use_frameworks!
 
-target 'SlidingTabbarController_Example', :exclusive => true do
+target 'SlidingTabbarController_Example' do
   pod 'SlidingTabbarController', :path => '../'
 end
 
-target 'SlidingTabbarController_Tests', :exclusive => true do
+target 'SlidingTabbarController_Tests' do
   pod 'SlidingTabbarController', :path => '../'
-
-  
 end

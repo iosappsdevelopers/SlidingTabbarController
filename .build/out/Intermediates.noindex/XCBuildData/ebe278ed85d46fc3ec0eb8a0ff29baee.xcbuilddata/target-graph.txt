@@ -1,0 +1,7 @@
+Target dependency graph (3 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'SlidingTabbarController-product' in project 'SlidingTabbarController'
+➜ Explicit dependency on target 'SlidingTabbarController' in project 'SlidingTabbarController'
+Target 'SlidingTabbarController-product' in project 'SlidingTabbarController'
+➜ Explicit dependency on target 'SlidingTabbarController' in project 'SlidingTabbarController'
+Target 'SlidingTabbarController' in project 'SlidingTabbarController' (no dependencies)

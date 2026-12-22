@@ -1,5 +1,5 @@
 PODS:
-  - SlidingTabbarController (0.1.0)
+  - SlidingTabbarController (0.2.0)
 
 DEPENDENCIES:
   - SlidingTabbarController (from `../`)
@@ -9,6 +9,8 @@ EXTERNAL SOURCES:
     :path: "../"
 
 SPEC CHECKSUMS:
-  SlidingTabbarController: d4bce026149193f0d0523407ca4fd591674afd89
+  SlidingTabbarController: 097c853abb970069c1641d469b053f904a8ace15
 
-COCOAPODS: 0.39.0
+PODFILE CHECKSUM: 2d0366eca28dd1074a841fb4a7d6c13a4e91dbe6
+
+COCOAPODS: 1.16.2

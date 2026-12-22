@@ -1,0 +1,4 @@
+module SlidingTabbarController {
+header "SlidingTabbarController-Swift.h"
+export *
+}

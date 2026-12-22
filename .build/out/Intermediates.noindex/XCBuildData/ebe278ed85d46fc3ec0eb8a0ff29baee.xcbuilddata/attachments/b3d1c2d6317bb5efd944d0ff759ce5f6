@@ -1,0 +1,49 @@
+{
+  "" : {
+    "diagnostics" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarController-primary.dia",
+    "emit-module-dependencies" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarController-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarController-primary-emit-module.dia",
+    "pch" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarController-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarController-primary.swiftdeps"
+  },
+  "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/Pod/Classes/SlidingTabbar.swift" : {
+    "const-values" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbar.swiftconstvalues",
+    "dependencies" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbar.d",
+    "diagnostics" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbar.dia",
+    "index-unit-output-path" : "/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbar.o",
+    "llvm-bc" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbar.bc",
+    "object" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbar.o",
+    "swift-dependencies" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbar.swiftdeps",
+    "swiftmodule" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbar~partial.swiftmodule"
+  },
+  "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/Pod/Classes/SlidingTabbarController.swift" : {
+    "const-values" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarController.swiftconstvalues",
+    "dependencies" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarController.d",
+    "diagnostics" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarController.dia",
+    "index-unit-output-path" : "/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarController.o",
+    "llvm-bc" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarController.bc",
+    "object" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarController.o",
+    "swift-dependencies" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarController.swiftdeps",
+    "swiftmodule" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarController~partial.swiftmodule"
+  },
+  "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/Pod/Classes/SlidingTabbarItem.swift" : {
+    "const-values" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarItem.swiftconstvalues",
+    "dependencies" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarItem.d",
+    "diagnostics" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarItem.dia",
+    "index-unit-output-path" : "/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarItem.o",
+    "llvm-bc" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarItem.bc",
+    "object" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarItem.o",
+    "swift-dependencies" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarItem.swiftdeps",
+    "swiftmodule" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarItem~partial.swiftmodule"
+  },
+  "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/Pod/Classes/SlidingTabbarItemView.swift" : {
+    "const-values" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarItemView.swiftconstvalues",
+    "dependencies" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarItemView.d",
+    "diagnostics" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarItemView.dia",
+    "index-unit-output-path" : "/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarItemView.o",
+    "llvm-bc" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarItemView.bc",
+    "object" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarItemView.o",
+    "swift-dependencies" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarItemView.swiftdeps",
+    "swiftmodule" : "/Volumes/Data-I(E)/Alerus Retirement/Files/SlidingTabbarCode/SlidingTabbarController/.build/out/Intermediates.noindex/SlidingTabbarController.build/Debug/SlidingTabbarController-t.build/Objects-normal/arm64/SlidingTabbarItemView~partial.swiftmodule"
+  }
+}
