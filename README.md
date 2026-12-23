@@ -23,7 +23,7 @@ To integrate SlidingTabbarController into your Xcode project using CocoaPods, sp
 
 ```ruby
 source 'https://github.com/CocoaPods/Specs.git'
-platform :ios, '8.0'
+platform :ios, '15.0'
 use_frameworks!
 
 pod 'SlidingTabbarController'

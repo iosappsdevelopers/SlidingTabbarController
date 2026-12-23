@@ -56,15 +56,15 @@
 		63F62D022F8874BFF7FE99AD40E8BD0D /* SlidingTabbarController-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SlidingTabbarController-dummy.m"; sourceTree = "<group>"; };
 		6EDD635669EF9DFC3E14993DA8FF5D35 /* Pods-SlidingTabbarController_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SlidingTabbarController_Tests-dummy.m"; sourceTree = "<group>"; };
 		72880BD49D19952F4176360C1EB7638F /* SlidingTabbarController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SlidingTabbarController.swift; path = Pod/Classes/SlidingTabbarController.swift; sourceTree = "<group>"; };
-		7B2B59359A17769A2B12F0E4BB83F4BE /* SlidingTabbarController.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = SlidingTabbarController.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7B2B59359A17769A2B12F0E4BB83F4BE /* SlidingTabbarController */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = SlidingTabbarController; path = SlidingTabbarController.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		83034EE3C3164FE8F32CC14F7E6D84CE /* Pods-SlidingTabbarController_Tests-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SlidingTabbarController_Tests-frameworks.sh"; sourceTree = "<group>"; };
-		8E7A742117439979CB3295D26F15BB08 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		8E7A742117439979CB3295D26F15BB08 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
 		911206A7078CB38EAC7D845F2673C9AE /* Pods-SlidingTabbarController_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SlidingTabbarController_Example.debug.xcconfig"; sourceTree = "<group>"; };
-		9179776A56F484B9EF25B2334876B385 /* SlidingTabbarController.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; path = SlidingTabbarController.podspec; sourceTree = "<group>"; tabWidth = 2; };
-		917A319E25EAC73D6B4B3E411EFDEAB2 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		9179776A56F484B9EF25B2334876B385 /* SlidingTabbarController.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = SlidingTabbarController.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		917A319E25EAC73D6B4B3E411EFDEAB2 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
 		961764B492883BAF2546D806279F3EF4 /* SlidingTabbarController.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SlidingTabbarController.modulemap; sourceTree = "<group>"; };
-		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		A1EF9B6B1DE48EF64A333B6D22726276 /* Pods_SlidingTabbarController_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SlidingTabbarController_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A1EF9B6B1DE48EF64A333B6D22726276 /* Pods-SlidingTabbarController_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-SlidingTabbarController_Example"; path = Pods_SlidingTabbarController_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		A344CE8A1C5C8E885B45462F2B6D6FA7 /* Pods-SlidingTabbarController_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-SlidingTabbarController_Example-frameworks.sh"; sourceTree = "<group>"; };
 		A4F2095A4B905F57BEF3419B5CBB751B /* SlidingTabbarController-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "SlidingTabbarController-prefix.pch"; sourceTree = "<group>"; };
 		B2FEC9C2EBCDE0E01694BFF27EFF2713 /* SlidingTabbarItemView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SlidingTabbarItemView.swift; path = Pod/Classes/SlidingTabbarItemView.swift; sourceTree = "<group>"; };
@@ -73,7 +73,7 @@
 		C33AF1FA3D9FDC256BDDE7BE9FFCA344 /* Pods-SlidingTabbarController_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SlidingTabbarController_Example.release.xcconfig"; sourceTree = "<group>"; };
 		CE356656EE2E607E715FDE46D72DDEF5 /* Pods-SlidingTabbarController_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SlidingTabbarController_Example-acknowledgements.plist"; sourceTree = "<group>"; };
 		D4F38651061053ED0009E58B4F6040F8 /* Pods-SlidingTabbarController_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SlidingTabbarController_Example-dummy.m"; sourceTree = "<group>"; };
-		E6D3E77C8EEDE575BE0B8CD433435EA6 /* Pods_SlidingTabbarController_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SlidingTabbarController_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E6D3E77C8EEDE575BE0B8CD433435EA6 /* Pods-SlidingTabbarController_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-SlidingTabbarController_Tests"; path = Pods_SlidingTabbarController_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		EDEBFC04A561B389FF9AB44EBFF792E3 /* SlidingTabbarController.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SlidingTabbarController.debug.xcconfig; sourceTree = "<group>"; };
 		EDEE7BC7AB5A75F1E6C050A507DA0202 /* Pods-SlidingTabbarController_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SlidingTabbarController_Tests.debug.xcconfig"; sourceTree = "<group>"; };
 		F2EF98108A186E32FD9772A36670AC93 /* SlidingTabbarController.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SlidingTabbarController.release.xcconfig; sourceTree = "<group>"; };
@@ -150,9 +150,9 @@
 		A1C72432A6BA0D9280FD267059C48927 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				A1EF9B6B1DE48EF64A333B6D22726276 /* Pods_SlidingTabbarController_Example.framework */,
-				E6D3E77C8EEDE575BE0B8CD433435EA6 /* Pods_SlidingTabbarController_Tests.framework */,
-				7B2B59359A17769A2B12F0E4BB83F4BE /* SlidingTabbarController.framework */,
+				A1EF9B6B1DE48EF64A333B6D22726276 /* Pods-SlidingTabbarController_Example */,
+				E6D3E77C8EEDE575BE0B8CD433435EA6 /* Pods-SlidingTabbarController_Tests */,
+				7B2B59359A17769A2B12F0E4BB83F4BE /* SlidingTabbarController */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -280,7 +280,7 @@
 			);
 			name = "Pods-SlidingTabbarController_Example";
 			productName = Pods_SlidingTabbarController_Example;
-			productReference = A1EF9B6B1DE48EF64A333B6D22726276 /* Pods_SlidingTabbarController_Example.framework */;
+			productReference = A1EF9B6B1DE48EF64A333B6D22726276 /* Pods-SlidingTabbarController_Example */;
 			productType = "com.apple.product-type.framework";
 		};
 		514ECF017E5BD57D17AE791C6EE0FF71 /* Pods-SlidingTabbarController_Tests */ = {
@@ -299,7 +299,7 @@
 			);
 			name = "Pods-SlidingTabbarController_Tests";
 			productName = Pods_SlidingTabbarController_Tests;
-			productReference = E6D3E77C8EEDE575BE0B8CD433435EA6 /* Pods_SlidingTabbarController_Tests.framework */;
+			productReference = E6D3E77C8EEDE575BE0B8CD433435EA6 /* Pods-SlidingTabbarController_Tests */;
 			productType = "com.apple.product-type.framework";
 		};
 		83854F6759D8F314267AC547E965762B /* SlidingTabbarController */ = {
@@ -317,7 +317,7 @@
 			);
 			name = SlidingTabbarController;
 			productName = SlidingTabbarController;
-			productReference = 7B2B59359A17769A2B12F0E4BB83F4BE /* SlidingTabbarController.framework */;
+			productReference = 7B2B59359A17769A2B12F0E4BB83F4BE /* SlidingTabbarController */;
 			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
@@ -338,6 +338,8 @@
 				en,
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
 			productRefGroup = A1C72432A6BA0D9280FD267059C48927 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -437,7 +439,6 @@
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
 				ENABLE_MODULE_VERIFIER = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Target Support Files/Pods-SlidingTabbarController_Example/Pods-SlidingTabbarController_Example-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
@@ -458,11 +459,12 @@
 			};
 			name = Release;
 		};
-		260A707F18CBE5E603E7B6B30C549A80 /* Release */ = {
+		2E67534A15E428FBAA008FAD92FA632F /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = F2EF98108A186E32FD9772A36670AC93 /* SlidingTabbarController.release.xcconfig */;
+			baseConfigurationReference = EDEBFC04A561B389FF9AB44EBFF792E3 /* SlidingTabbarController.debug.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
@@ -474,7 +476,7 @@
 				ENABLE_MODULE_VERIFIER = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_PREFIX_HEADER = "Target Support Files/SlidingTabbarController/SlidingTabbarController-prefix.pch";
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "Target Support Files/SlidingTabbarController/SlidingTabbarController-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
@@ -486,13 +488,12 @@
 				SKIP_INSTALL = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
 				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
-			name = Release;
+			name = Debug;
 		};
 		3C30B22AAE0E8E3B589E56E6F3D7FCFF /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -511,7 +512,6 @@
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
 				ENABLE_MODULE_VERIFIER = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Target Support Files/Pods-SlidingTabbarController_Example/Pods-SlidingTabbarController_Example-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
@@ -548,7 +548,6 @@
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
 				ENABLE_MODULE_VERIFIER = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Target Support Files/Pods-SlidingTabbarController_Tests/Pods-SlidingTabbarController_Tests-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
@@ -562,6 +561,43 @@
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		81D8B5D8D4A420490BA6B14994D6FB05 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F2EF98108A186E32FD9772A36670AC93 /* SlidingTabbarController.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/SlidingTabbarController/SlidingTabbarController-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/SlidingTabbarController/SlidingTabbarController-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/SlidingTabbarController/SlidingTabbarController.modulemap";
+				PRODUCT_MODULE_NAME = SlidingTabbarController;
+				PRODUCT_NAME = SlidingTabbarController;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
@@ -622,7 +658,6 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -686,52 +721,17 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRIP_INSTALLED_PRODUCT = NO;
-				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 5.0;
 				SYMROOT = "${SRCROOT}/../build";
 			};
 			name = Release;
-		};
-		BCCEF8AD0EC2323751422C30FA78900C /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = EDEBFC04A561B389FF9AB44EBFF792E3 /* SlidingTabbarController.debug.xcconfig */;
-			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/SlidingTabbarController/SlidingTabbarController-prefix.pch";
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "Target Support Files/SlidingTabbarController/SlidingTabbarController-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/SlidingTabbarController/SlidingTabbarController.modulemap";
-				PRODUCT_MODULE_NAME = SlidingTabbarController;
-				PRODUCT_NAME = SlidingTabbarController;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 4.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
 		};
 		CC83CB1B9CC2ADC865CA444B6E7D7479 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -750,7 +750,6 @@
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
 				ENABLE_MODULE_VERIFIER = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Target Support Files/Pods-SlidingTabbarController_Tests/Pods-SlidingTabbarController_Tests-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
@@ -785,8 +784,8 @@
 		0B32CF84109D79A32E38A2472D32910B /* Build configuration list for PBXNativeTarget "SlidingTabbarController" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				BCCEF8AD0EC2323751422C30FA78900C /* Debug */,
-				260A707F18CBE5E603E7B6B30C549A80 /* Release */,
+				2E67534A15E428FBAA008FAD92FA632F /* Debug */,
+				81D8B5D8D4A420490BA6B14994D6FB05 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

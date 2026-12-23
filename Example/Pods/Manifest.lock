@@ -9,7 +9,7 @@ EXTERNAL SOURCES:
     :path: "../"
 
 SPEC CHECKSUMS:
-  SlidingTabbarController: 097c853abb970069c1641d469b053f904a8ace15
+  SlidingTabbarController: ef3ba4c3b0126a46286cdfedf0e99f26d79635d6
 
 PODFILE CHECKSUM: 2d0366eca28dd1074a841fb4a7d6c13a4e91dbe6
 

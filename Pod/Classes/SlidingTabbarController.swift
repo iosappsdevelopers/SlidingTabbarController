@@ -106,20 +106,20 @@ public class SlidingTabbarController: UIViewController, SlidingTabbarDelegate {
   private func replaceViewController(currentController: UIViewController?, newController: UIViewController?) {
     
     guard let newController = newController else { return }
-    currentController?.willMove(toParentViewController: nil)
+    currentController?.willMove(toParent: nil)
     container.removeConstraints(container.constraints)
     currentController?.view.removeFromSuperview()
-    currentController?.removeFromParentViewController()
-    addChildViewController(newController)
+    currentController?.removeFromParent()
+    addChild(newController)
     newController.view.translatesAutoresizingMaskIntoConstraints = false
     container.addSubview(newController.view)
     
-    let views: [String: Any] = [ "view": newController.view ]
+    let views: [String: Any] = [ "view": newController.view as Any ]
     container.addConstraints(NSLayoutConstraint
       .constraints(withVisualFormat: "H:|[view]|", options: [], metrics: nil, views: views))
     container.addConstraints(NSLayoutConstraint
       .constraints(withVisualFormat: "V:|[view]|", options: [], metrics: nil, views: views))
-    newController.didMove(toParentViewController: self)
+    newController.didMove(toParent: self)
     
   }
     
