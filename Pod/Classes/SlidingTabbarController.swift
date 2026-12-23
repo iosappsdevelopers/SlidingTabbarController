@@ -84,12 +84,12 @@ public class SlidingTabbarController: UIViewController, SlidingTabbarDelegate {
     guard let newController = newController else { return }
 
     // Remove the current child view controller
-      currentController?.willMove(toParentViewController: nil)
+    currentController?.willMove(toParent: nil)
     currentController?.view.removeFromSuperview()
-      currentController?.removeFromParentViewController()
+    currentController?.removeFromParent()
 
     // Add the new child view controller
-      addChildViewController(newController)
+    addChild(newController)
 
     newController.view.translatesAutoresizingMaskIntoConstraints = false
     container.addSubview(newController.view)
@@ -114,7 +114,7 @@ public class SlidingTabbarController: UIViewController, SlidingTabbarDelegate {
         )
     )
 
-      newController.didMove(toParentViewController: self)
+      newController.didMove(toParent: self)
   }
   
   public func viewControllerAtIndex(index: Int) -> UIViewController? {
