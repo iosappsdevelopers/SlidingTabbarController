@@ -9,17 +9,19 @@
 import UIKit
 
 public struct SlidingTabbarItem {
-  
-  public var image: UIImage
-  public var highlightedImage: UIImage
-  public var title: String?
-  public var controller: UIViewController
+    
+    public var image: UIImage
+    public var highlightedImage: UIImage
+    public var title: String?
+    public var highlightedTitleColor: UIColor
+    public var controller: UIViewController
 
-  public init(image: UIImage, highlightedImage: UIImage, title: String? = nil, controller: UIViewController) {
-    self.image = image
-    self.controller = controller
-    self.title = title
-    self.highlightedImage = highlightedImage
+      public init(image: UIImage, highlightedImage: UIImage, title: String? = nil, highlightedTitleColor: UIColor, controller: UIViewController) {
+      self.image = image
+      self.highlightedImage = highlightedImage
+      self.title = title
+      self.highlightedTitleColor = highlightedTitleColor
+      self.controller = controller
+    }
+    
   }
-  
-}

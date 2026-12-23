@@ -29,43 +29,43 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
             SlidingTabbarItem(
                 image: UIImage(named: "alligator")!,
                 highlightedImage: UIImage(named: "alligator_filled")!,
-                title: "Alligator",
+                title: "Alligator", highlightedTitleColor: .clear,
                 controller: ViewController(imageName: "alligator_large")
             ),
             SlidingTabbarItem(
                 image: UIImage(named: "ant")!,
                 highlightedImage: UIImage(named: "ant_filled")!,
-                title: "Ant",
+                title: "Ant", highlightedTitleColor: .clear,
                 controller: ViewController(imageName: "ant_large")
             ),
             SlidingTabbarItem(
                 image: UIImage(named: "bat_face")!,
                 highlightedImage: UIImage(named: "bat_face_filled")!,
-                title: "Bat",
+                title: "Bat", highlightedTitleColor: .clear,
                 controller: ViewController(imageName: "bat_large")
             ),
             SlidingTabbarItem(
                 image: UIImage(named: "bear")!,
                 highlightedImage: UIImage(named: "bear_filled")!,
-                title: "Bear",
+                title: "Bear", highlightedTitleColor: .clear,
                 controller: ViewController(imageName: "bear_large")
             ),
             SlidingTabbarItem(
                 image: UIImage(named: "beaver")!,
                 highlightedImage: UIImage(named: "beaver_filled")!,
-                title: "Beaver",
+                title: "Beaver", highlightedTitleColor: .clear,
                 controller: ViewController(imageName: "beaver_large")
             ),
             SlidingTabbarItem(
                 image: UIImage(named: "bee")!,
                 highlightedImage: UIImage(named: "bee_filled")!,
-                title: "Bee",
+                title: "Bee", highlightedTitleColor: .clear,
                 controller: ViewController(imageName: "bee_large")
             ),
             SlidingTabbarItem(
                 image: UIImage(named: "bird")!,
                 highlightedImage: UIImage(named: "bird_filled")!,
-                title: "Bird",
+                title: "Bird", highlightedTitleColor: .clear,
                 controller: ViewController(imageName: "bird_large")
             )
         ]
