@@ -102,7 +102,7 @@ public class SlidingTabbar: UIView, UIScrollViewDelegate {
     @objc func selectItem(tapGesture: UITapGestureRecognizer) {
         guard let views = views,
               let itemView = tapGesture.view as? SlidingTabbarItemView,
-              let index = views.index(of: itemView) else { return }
+              let index = views.firstIndex(of: itemView) else { return }
         views.forEach {
             $0.selected = false
             $0.imageView.tintColor = self.tabbarDelegate?.tabbarImageViewIndicatorColor().withAlphaComponent(0.5)
@@ -129,23 +129,23 @@ public class SlidingTabbar: UIView, UIScrollViewDelegate {
     //New method added for display bottom tab as selected based on selected Index
     @objc func selectTabBarItem(tapBarItem: SlidingTabbarItemView) {
         guard let views = views,
-              let itemView = tapBarItem as? SlidingTabbarItemView,
-              let index = views.index(of: itemView) else { return }
+              // let itemView = tapBarItem as? SlidingTabbarItemView,
+              let index = views.firstIndex(of: tapBarItem) else { return }
         views.forEach {
             $0.selected = false
             $0.imageView.tintColor = self.tabbarDelegate?.tabbarImageViewIndicatorColor().withAlphaComponent(0.5) 
             $0.titleLabel.text = $0.title
         }
     
-        itemView.selected = true
-        itemView.imageView.tintColor = self.tabbarDelegate?.tabbarImageViewIndicatorColor()
+        tapBarItem.selected = true
+        tapBarItem.imageView.tintColor = self.tabbarDelegate?.tabbarImageViewIndicatorColor()
         self.scrollView.flashScrollIndicators()
         
         tabbarDelegate?.itemSelected(index: index)
         
         UIView.animate(withDuration: 0.3, delay: 0, usingSpringWithDamping: 0.75, initialSpringVelocity: 0.8, options: .curveEaseInOut, animations: {
             
-            var x = itemView.center.x - self.scrollView.frame.width * 0.5
+            var x = tapBarItem.center.x - self.scrollView.frame.width * 0.5
             x = min(self.scrollView.contentSize.width - self.scrollView.frame.width, x)
             self.scrollView.contentOffset = CGPoint(x: max(x, 0), y:0)
             
@@ -183,7 +183,8 @@ public class SlidingTabbar: UIView, UIScrollViewDelegate {
     var views: [String: UIView] = ["scrollView": scrollView]
     var horizontalFormat = "H:|"
     self.views!.forEach {
-      let key = "item\(self.views!.index(of: $0)!)"
+      guard let index = self.views?.firstIndex(of: $0) else { return }
+      let key = "item\(index)"
       views[key] = $0
       horizontalFormat += "[\(key)(\(size.width))]-0-"
       scrollView.addConstraints(NSLayoutConstraint
